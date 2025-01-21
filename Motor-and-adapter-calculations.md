@@ -13,7 +13,7 @@
 - **Total Weight**: `Ma+Mb+Mc=116.766gm
 - **Net Force**:1.144312 N   
 - **Total Torque (with F.O.S 1.5)**:  
-  `N-mm * 1.5 = 413 N-mm`  
+  `N-mm * 1.5 = 413 N-m`  
 
 - **Motor Selected**: **NEMA-17 Stepper Motor**  
   - Torque: 0.514 kg/cm`  
@@ -22,34 +22,26 @@
 ---
 
 ## For DC MOTOR  
-- **Mass Breakdown**:  
-  - Base Plate: `1.19 g/cm³ * 57.6 cm³ = 68.544 g`  
-  - Side Plates: `0.74 g/cm³ * 2 = 1.48 g`  
-  - Threaded Rod: `8.73 g/cm³ * 24.72 cm = 215 g`  
-  - Plain Rod: `8.03 g/cm³ * 23.55 cm = 189 g`  
-  - Motor Base Plate: `1.19 g/cm³ * 5.22 cm³ = 6.21 g`  
-
-- **Total Weight**: `532.51 g`  
-- **Net Horizontal Force**:  
-  `0.13 * 5325.1 N = 692.263 N`  
-- **Back Driving Torque**: `250 N-mm`  
+  ##Volume BreakDown
+  - Rock=12.87cm^3
+  - Bush Volume=V2-V1=6.10416 cm^3
+  - pinion=V2-V1=13.0683 cm^3 
+    
+  
+- **Total Volume**: `32.03499cm^3`  
+- **Total Weight**: DENSITY *VOLUME 
+  `1.18*32.03499=57.662982gms`  
+- **Total F orce**: `0.2322N`  
 - **Total Torque (with F.O.S 1.5)**:  
-  `250 N-mm * 1.5 = 375 N-mm`  
+  `0.893 N-mm * 1.5 = 1.2889  
 
-- **Motor Selected**: **NEMA-17 Stepper Motor**  
-  - Torque: `4.8 kg-cm`  
-  - Current Rating: `2.5 A`  
+- **Motor Selected**: **DC MOTOR**  
+  - Torque: `1.2889 kg-cm`  
+  - Current Rating: `570mA`  
 
 ---
 
-## Z-Axis Motor Calculations  
-- **Total Mass to be Lifted**: `58.08 g`  
-- **Total Force**: `569.76 N`  
-- **Torque Required**: `0.04 N-m`  
-
-- **Motor Selected**: **9g Servo Motor**  
-  - Torque: `100 g-cm`  
-  - Current Rating: `650 mA`  
+  
 
 ---
 
@@ -62,6 +54,6 @@ The power value is calculated as:
 \]  
 
 Based on this calculation, the selected adapter is:  
-- **12V-2A Adapter**  
+- **12V Adapter**  
 
 ---
