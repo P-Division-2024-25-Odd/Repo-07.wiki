@@ -1,12 +1,12 @@
 # 7.1 Motor Sizing Calculations  
 
 ## Motor Calculations 
-##FOR STEPPER MOTOR 
+## FOR STEPPER MOTOR 
 - **Mass Breakdown**:  
   - mass of acrylic sheets=27.41*1.8=32.38gms  
   - mass of rod: 5.652*7.85=44.3682  
   - mass of coupler: `5.1025*7.85=40.054625  
-  - VOLUMES:
+  -## VOLUMES:
   - Volume of the Inclined  Plane=21
   - volume of the BUSH =v2-v1=6.10416 
   -Volume of the pinion=v2-v1=13.06083
@@ -55,5 +55,5 @@ The power value is calculated as:
 
 Based on this calculation, the selected adapter is:  
 - **12V Adapter**  
-
+##LIKE WISE FOR BOTH THE MOTORS WE ARE SELECTING 12V ADAPTERS
 ---
