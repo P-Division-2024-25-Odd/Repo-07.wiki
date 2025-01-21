@@ -7,7 +7,7 @@
   - mass of rod: 5.652*7.85=44.3682  
   - mass of coupler: `5.1025*7.85=40.054625  
   - VOLUMES:
-  - Volume of the Inclined  Plane
+  - Volume of the Inclined  Plane=21
   - volume of the BUSH =v2-v1=6.10416 
   -Volume of the pinion=v2-v1=13.06083
 - **Total Weight**: `Ma+Mb+Mc=116.766gm
